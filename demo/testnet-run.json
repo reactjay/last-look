@@ -1,0 +1,45 @@
+{
+  "token": "CC4EMLFWYDBANLEGGRGGC4SXVGNYFWCUFSJWXLEUOGD3A7T3PWJMORUX",
+  "manifest": {
+    "version": "last-look/manifest/v2",
+    "batchId": "b-17a1ea5fe3",
+    "title": "Winter 2026 pilot grants",
+    "foundation": {
+      "name": "Northwind Community Foundation",
+      "address": "GAQC54LHWGYEEXNQVGR44JVLKJ63FF2CRBWQ2IRPUK4WD6OEUNXVWGX7"
+    },
+    "network": "testnet",
+    "token": "CC4EMLFWYDBANLEGGRGGC4SXVGNYFWCUFSJWXLEUOGD3A7T3PWJMORUX",
+    "createdAt": "2026-12-29T07:52:25.999Z",
+    "grantees": [
+      {
+        "index": 0,
+        "name": "River Valley Free Clinic",
+        "address": "GDLJT7LM2NR2VZQM27AWEB74DYSEOBV7RE3PUKTGV2SXSPJZJTBON3NP",
+        "txHash": "0f3ad5e7ffb257e4a14ed4a657ee4a3cf203487215c8d6c903a56f66d35fa3d9",
+        "commitment": "1c283db2d9d98316255249017d3062d7aec6b3918f2e15f21b94f7f0ebc02b051113fd1b0dd584db29275192bd118a88d833affdf6325786c653200e443d02b4"
+      },
+      {
+        "index": 1,
+        "name": "Open Maps Cooperative",
+        "address": "GCCIIIBOVGKEJ7E5ZSQJPRH5QX52DUVD2VL3CEXY7YIKKEFOUFUVJAH6",
+        "txHash": "8522c989c191d694af2373224efe6e583e162697f7110027d5cf74fd2ca99e0b",
+        "commitment": "1d5b792a33ab9e8cd360b72feeab1e1043ceb4fb19d5f8094f49eeda039cd1a626008a0fbd0a80d6e41dc9dfc77fc57dd73b008bc96622636f49b15fbf24410d"
+      }
+    ],
+    "totalCommitment": "2427181a7b69d8dd660a3343975e09810488f098b05cf521e72a87d603a6cfda111cfb3174b490056cc5b689f573c13d0bdd9d9d4faa6e6ba669bf653c120b88",
+    "auditPacket": {
+      "alg": "AES-256-GCM",
+      "iv": "iGH8ObTVSDCwWrrT",
+      "ct": "k-esy58frX95L06MRYIoJD8HyMaEtuw0E1zRXJfuxbahSLGObX2p00S_Ui_HblXig0YBZsL4kix_M26w10IVJ6StrEgVDDAxE7PYRJCgRSJAtvcLOGv8e7GBwwu7fIdq9dTxWZvJN09JtyjWynWk0CkVMuOYFcI_tj7v3R3Gkb0UT-EuHX11hrdPiLyBxlwHEgi89bnSB2OAC37Vnc9k25mg8Yl2MWWSCjA_me81mxE3ObOwe4hXfgYxREWDzEaIK-4oQ2I2ndmHnovobmc6uwkc7CKVFWN5w7yz6WebqBevEH-bWL63HNqOPtkS12-Mbd8uQNmhSc1ZPN1LceEIjZkP9GGFe7bDKg4mpYu95tUKZzSTK-KhqeXbPGTEZW59bkL-R6SCCeTTiNBFJCzM48GNknYPJEKXQvIW25bmOLr08rtSJw3tBIA_IaNkicT2REKMzlffk5TKLBWvXr7c1388iTo2B8n3gC7Fv3fEP-yamyADsXkp70WRxGkZ5ltr1lxiexQHi4TQvNwfeIShc7mb61OHpvl1ccpnzX1YC3P-_eKr9kc"
+    },
+    "digest": "b48ff8e0e4f10b3d7303d5fc3ac08834bd9baee6b5f2173c1cf8cf848741da14",
+    "signature": "e18bde47fa6fda45870ebe325263c2f7d5214ff3ecf64613b865964ac52cd7a6fbc7e6bb11f7191c4998a752f2b3d63d46e1f75f2f5c44b68534512be5b3d90e"
+  },
+  "withdrawal": {
+    "at": "2026-12-29T07:57:28.418Z",
+    "amount": "3000000000",
+    "destination": "GBHCJRIGLNO2SLJ4P7P46MVMKG6SSB4RIYGIORZTGNAYC4KKJLRZZ4T5",
+    "txHash": "a0aa6d882ece1ea176527891fdcd124e2fbbaebaa697c7fc844c0b33d88aef8d"
+  }
+}
