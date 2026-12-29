@@ -4,6 +4,8 @@
 
 Confidential Tokens on Stellar hide amounts and balances but keep counterparties public. That's exactly what a foundation needs: *"I want you to know I paid this person, just not how much."* But nobody has shipped the operational workflow around them: registering, batching, getting money to non-crypto grantees, backing up openings, and showing an auditor the numbers. Last Look is that workflow.
 
+**Who it's for:** foundations, grant programs and DAOs that must show who they fund and prove the total to an auditor, without publishing what each grantee got.
+
 ## What it does
 
 | Step | Who | What happens |
@@ -54,7 +56,9 @@ The hosted demo is the same app with the console and the simulated ledger runnin
 
 The real console isn't hosted, because it holds custody keys and has no login. Build the demo with `VITE_DEMO=1 pnpm vite build`.
 
-## Run it
+## How to run
+
+Needs Node 22 or newer and pnpm 11. No environment variables or accounts are required.
 
 ```bash
 pnpm install
