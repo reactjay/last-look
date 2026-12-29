@@ -64,7 +64,7 @@ button { font-family: inherit; }
 .card-foot { padding: 14px 22px; border-top: 1px solid var(--border); background: #fbfbfc; border-radius: 0 0 var(--radius) var(--radius); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .grid-side { display: grid; grid-template-columns: 1fr 340px; gap: 20px; align-items: start; }
-@media (max-width: 900px) { .grid2, .grid-side, .stats { grid-template-columns: 1fr !important; } .tabs { display: none; } }
+@media (max-width: 900px) { .grid2, .grid-side, .stats { grid-template-columns: 1fr !important; } }
 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); }
 .stat { padding: 20px 22px; }
@@ -230,3 +230,9 @@ button { font-family: inherit; }
 }
 
 .demo-note { padding: 9px 20px; text-align: center; font-size: 13px; background: var(--brand-soft, #eeedfd); }
+
+@media (max-width: 900px) {
+  .topbar-in { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 8px; row-gap: 6px; }
+  .tabs { display: flex; order: 3; flex: 1 0 100%; margin: 0; overflow-x: auto; }
+  .tabs a { white-space: nowrap; }
+}
