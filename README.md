@@ -48,6 +48,8 @@ On testnet, confidential keys are derived from the Stellar signer (SEP-53 signer
 
 ## Public demo
 
+**https://last-look-kappa.vercel.app**
+
 The hosted demo is the same app with the console and the simulated ledger running inside your browser (`src/demo.ts`). Nothing is sent to a server, and visitors can't see each other's data. The **Audit** page has a "Load testnet example" button that checks two real testnet payments. Its auditor key is published on purpose: the grantees are fictional.
 
 The real console isn't hosted, because it holds custody keys and has no login. Build the demo with `VITE_DEMO=1 pnpm vite build`.

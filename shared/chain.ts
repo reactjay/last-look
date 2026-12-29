@@ -38,7 +38,7 @@ export async function fetchTestnetTransfer(txHash: string): Promise<ChainTransfe
 async function readTransaction(txHash: string): Promise<{ envelope_xdr: string; successful: boolean } | null> {
   for (let attempt = 1; ; attempt++) {
     try {
-      const r = await fetch(`https://horizon-testnet.stellar.org/transactions/${txHash}`, { signal: AbortSignal.timeout(20_000) });
+      const r = await fetch(`https://horizon-testnet.stellar.org/transactions/${txHash}`, { signal: AbortSignal.timeout(45_000) });
       if (r.status === 404) return null;
       if (r.ok) return (await r.json()) as { envelope_xdr: string; successful: boolean };
     } catch {
